@@ -1,0 +1,46 @@
+
+
+[
+  {
+    "nome": "Drogaria Araujo - Savassi",
+    "cidade": "Belo Horizonte",
+    "endereco": "Av. Cristóvão Colombo, 300 - Savassi",
+    "lat": -19.9396,
+    "lon": -43.9347
+  },
+  {
+    "nome": "Drogaria Araujo - Barreiro",
+    "cidade": "Belo Horizonte",
+    "endereco": "Av. Visconde de Ibituruna, 235 - Barreiro",
+    "lat": -19.9751,
+    "lon": -44.0254
+  },
+  {
+    "nome": "Faculdade de Farmácia UFMG",
+    "cidade": "Belo Horizonte",
+    "endereco": "Av. Antônio Carlos, 6627 - Pampulha",
+    "lat": -19.8676,
+    "lon": -43.9675
+  },
+  {
+    "nome": "Drogaria Araujo - Eldorado",
+    "cidade": "Contagem",
+    "endereco": "Av. João César de Oliveira, 1275 - Eldorado",
+    "lat": -19.9324,
+    "lon": -44.0535
+  },
+  {
+    "nome": "Drogaria Araujo - Centro Betim",
+    "cidade": "Betim",
+    "endereco": "Av. Governador Valadares, 640 - Centro",
+    "lat": -19.9683,
+    "lon": -44.1986
+  },
+  {
+    "nome": "Drogaria Araujo - Jardim Canadá",
+    "cidade": "Nova Lima",
+    "endereco": "Alameda Oscar Niemeyer, 1033 - Jardim Canadá",
+    "lat": -19.9822,
+    "lon": -43.8517
+  }
+]
