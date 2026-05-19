@@ -44,6 +44,7 @@ async function buscarCEP() {
   );
 
   const dadosGeo = await respostaGeo.json();
+  console.log(dadosGeo);
 
   if (dadosGeo.length === 0) {
     alert("Localização não encontrada");
@@ -52,6 +53,7 @@ async function buscarCEP() {
 
   const lat = parseFloat(dadosGeo[0].lat);
   const lon = parseFloat(dadosGeo[0].lon);
+  console.log(lat, lon);
 
   // Centraliza mapa
   map.setView([lat, lon], 13);
@@ -78,7 +80,7 @@ async function buscarPontosMaisProximos(userLat, userLon) {
   const resposta = await fetch('pontos.json');
 
   const pontos = await resposta.json();
-
+  console.log(pontos);
   let menorDistancia = Infinity;
   let pontoMaisProximo = null;
 
